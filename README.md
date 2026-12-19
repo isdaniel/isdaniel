@@ -1,7 +1,7 @@
 - 😄 I’m currently working on Taipei, passionate about creating and develop OOP，AOP program architecture, enjoy in design pattern
 - 🌱 I'm good at SQL Server/PostgreSQL performance tuning, big fan on .net/rust stuff, like to create elegance programme architecture
 - 📫 I'm an open-source, StackOverflow contributor.
-- ✍️ I write at [石頭的coding之路](https://isdaniel.github.io/) — PostgreSQL internals, Rust/pgrx extensions, and .NET source-code deep dives (mostly Traditional Chinese, [English articles here](https://isdaniel.github.io/en/))
+- ✍️ I write at [石頭的coding之路](https://isdaniel.github.io/) — PostgreSQL internals, Rust/pgrx extensions, and .NET source-code deep dives
 
 ### 📚 Start with a topic hub
 - [PostgreSQL Internals and Performance](https://isdaniel.github.io/topics/postgresql-internals-performance/) — TOAST/varlena, page layout, HOT updates, autovacuum, cost-based tuning
